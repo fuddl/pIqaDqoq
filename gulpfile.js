@@ -1,5 +1,4 @@
 const cheerio = require('gulp-cheerio');
-const fontmin = require('gulp-fontmin');
 const gulp = require('gulp');
 const iconfont = require('gulp-iconfont');
 const pug = require('gulp-pug');
